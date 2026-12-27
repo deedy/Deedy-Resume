@@ -67,16 +67,42 @@
         -moz-columns: 2;
       }
     </style>
+    <style>
+      @page {
+        size: A4;
+        margin: 14mm;
+      }
+      @media print {
+        body {
+          background: #fff;
+          line-height: 1.35;
+        }
+        .container {
+          width: auto;
+          margin: 0;
+          padding: 0;
+          box-shadow: none;
+        }
+        .job__bullets li,
+        .competency {
+          break-inside: avoid;
+        }
+        h3,
+        .job__header {
+          break-after: avoid;
+        }
+      }
+    </style>
   </head>
   <body>
     <div class="container">
       <header>
         <h1>Partha Sarathi Ghosh</h1>
-        <h2>Technical Architect | Full-Stack Developer</h2>
+        <h2>Senior Software Engineer and Technical Lead</h2>
       </header>
 
       <div class="contact">
-        📍 London, UK | 📞 +44 7867218682 | ✉️
+        📍 Leeds, UK | 📞 +44 7867218682 | ✉️
         <a href="mailto:ghosh.bumba@gmail.com">ghosh.bumba@gmail.com</a><br />
         🔗 <a href="https://linkedin.com/in/architect-partha">LinkedIn</a> |
         <a href="https://github.com/bumbapartha">GitHub</a> |
@@ -87,20 +113,14 @@
       </div>
 
       <section>
-        <h3>Professional Summary</h3>
+        <h3>Profile</h3>
         <p>
-          <b
-            >Technical Architect & Full-Stack Engineer with 15+ years’
-            experience</b
-          >
-          building enterprise applications across finance, telecom, and SaaS.
-          Expert in
-          <strong
-            >microservices, cloud-native architectures, and full-stack
-            Java/JavaScript ecosystems</strong
-          >. Proven track record in system modernization, performance
-          optimization, and secure, scalable design while mentoring teams and
-          driving technical excellence
+          <strong>Hands-on technical leader with 20 years’ experience</strong>
+          building enterprise applications in banking, insurance and telecoms.
+          Has led teams of up to 25 developers, moved legacy systems to
+          microservices, and delivered secure cloud services on AWS using
+          Terraform and CI/CD. Works directly with senior stakeholders to agree
+          requirements and plan the next phase of delivery.
         </p>
       </section>
 
@@ -194,24 +214,34 @@
           <article class="job">
             <div class="job__header">
               <div>
-                <h4 class="job__title">Senior Software Engineer – Vonage</h4>
-                <div class="job__meta">
-                  Apr 2022 – Present | London, UK (Remote)
-                </div>
+                <h4 class="job__title">Senior Software Engineer, Vonage</h4>
+                <div class="job__meta">April 2022 to present | UK (remote)</div>
               </div>
             </div>
             <ul class="job__bullets">
               <li>
-                <strong>Architected and delivered</strong> the Vonage Customer
-                Dashboard for enterprise clients with high availability.
+                <strong>Lead a team of 15 developers</strong>, guiding design, code quality and delivery.
               </li>
               <li>
-                <strong>Improved CI/CD pipelines</strong> with Jenkins & GitHub
-                Actions, cutting deployment time and improving reliability.
+                <strong>Architected and delivered</strong> the Vonage Customer Dashboard, a high-availability service for enterprise clients.
               </li>
               <li>
-                <strong>Led reviews & security assessments</strong>, reducing
-                vulnerabilities and improving quality (SonarQube-driven).
+                <strong>Use Terraform</strong> to manage AWS infrastructure as code, including S3 and CloudFront.
+              </li>
+              <li>
+                <strong>Improved CI/CD pipelines</strong> with Jenkins and GitHub Actions, cutting deployment time and making releases more reliable.
+              </li>
+              <li>
+                <strong>Demonstrate new applications to senior stakeholders</strong>, discuss requirements with them and help plan the next phase of work.
+              </li>
+              <li>
+                <strong>Proposed an AI-assisted pair programming approach</strong> to improve how the team works.
+              </li>
+              <li>
+                <strong>Led code reviews and security assessments</strong> that reduced vulnerabilities and improved code quality.
+              </li>
+              <li>
+                Work on the end-to-end test suite, built in <strong>Python</strong>.
               </li>
             </ul>
           </article>
@@ -220,60 +250,46 @@
           <article class="job">
             <div class="job__header">
               <div>
-                <h4 class="job__title">
-                  Associate Consultant / Technical Architect – TCS
-                </h4>
-                <div class="job__meta">
-                  Nov 2010 – Apr 2022 | Kolkata, India
-                </div>
+                <h4 class="job__title">Technical Architect and Associate Consultant, Tata Consultancy Services</h4>
+                <div class="job__meta">November 2010 to April 2022 | Kolkata, India</div>
               </div>
             </div>
             <ul class="job__bullets">
               <li>
-                <strong>Designed & implemented</strong> insurance and banking
-                platforms handling high-volume transactions.
+                <strong>Led a team of 25 developers</strong> and mentored engineers in system design and cloud migration.
               </li>
               <li>
-                <strong>Created seed projects</strong> & reusable frameworks,
-                reducing onboarding time significantly.
+                <strong>Designed and delivered</strong> banking and insurance platforms handling high volumes of transactions.
               </li>
               <li>
-                <strong>Led teams & mentored engineers</strong> on system design
-                and cloud migration best practices.
+                <strong>Moved legacy monolithic systems to microservices</strong>, making them easier to scale and maintain.
               </li>
               <li>
-                <strong>Performed performance tuning</strong>, boosting
-                throughput and reducing latency.
+                <strong>Created starter projects</strong> and reusable frameworks that set common standards and shortened onboarding.
               </li>
               <li>
-                Migrated legacy monoliths into microservices for scalability and
-                maintainability.
+                <strong>Tuned application performance</strong> to increase throughput and reduce response times.
               </li>
             </ul>
           </article>
 
-          <!-- Earlier Career -->
+          <!-- Earlier roles -->
           <article class="job">
             <div class="job__header">
               <div>
-                <h4 class="job__title">Earlier Career – Developer Roles</h4>
-                <div class="job__meta">2006 – 2010 | Kolkata, India</div>
+                <h4 class="job__title">Earlier roles</h4>
+                <div class="job__meta">July 2006 to November 2010 | Kolkata, India</div>
               </div>
             </div>
             <ul class="job__bullets">
               <li>
-                Senior Software Engineer at
-                <strong>GeoTech Informatics</strong>, developing GIS-based
-                insurance applications and introducing unit testing practices.
+                <strong>Senior Software Engineer, GeoTech Informatics (2008 to 2010):</strong> built map-based insurance applications and introduced unit testing. Named Best Employee of the Year in 2009.
               </li>
               <li>
-                Software Developer at <strong>Creationet Infosystem</strong>,
-                building reporting modules with Java Swing & Jasper Reports.
+                <strong>Software Developer, Creationet Infosystems (2007 to 2008):</strong> built reporting modules in Java.
               </li>
               <li>
-                Web Developer at <strong>Sansoft India</strong>, delivering
-                client portals using PHP & CMS platforms (Joomla, Drupal,
-                WordPress).
+                <strong>Web Developer, Sansoft India (2006 to 2007):</strong> delivered client websites in PHP.
               </li>
             </ul>
           </article>
@@ -336,62 +352,37 @@
 
       <!-- HTML (place in the body where you want the section) -->
       <section class="core-competencies" id="core-competencies">
-        <h3 class="core-competencies__title">Core Competencies</h3>
+        <h3 class="core-competencies__title">Key skills</h3>
 
         <div class="competency-grid">
           <div class="competency">
-            <h4 class="competency__heading">Architecture & System Design</h4>
-            <p class="competency__desc">
-              <strong>10+ years</strong> designing scalable microservices and
-              distributed systems. Expert in HLD/LLD, UML, design patterns and
-              domain-driven design (DDD).
-            </p>
+            <h4 class="competency__heading">Technical leadership</h4>
+            <p class="competency__desc">Leading and mentoring developers, engineering standards, code review, solution design</p>
           </div>
 
           <div class="competency">
-            <h4 class="competency__heading">Full-Stack Development</h4>
-            <p class="competency__desc">
-              Deep experience with
-              <strong>Java (Spring Boot, Hibernate)</strong> and
-              <strong>JavaScript (Angular, Vue, Node.js)</strong>. Built and
-              maintained production applications serving large user bases.
-            </p>
+            <h4 class="competency__heading">Cloud and DevOps</h4>
+            <p class="competency__desc">AWS (including S3 and CloudFront), Terraform, GitHub Actions, Jenkins, JFrog, Maven</p>
           </div>
 
           <div class="competency">
-            <h4 class="competency__heading">Cloud & DevOps</h4>
-            <p class="competency__desc">
-              Hands-on with <strong>AWS</strong> and Spring Cloud (Eureka, Zuul,
-              Config, Zipkin). CI/CD pipelines using Jenkins, JFrog, Maven, and
-              Git/TFS for reliable deployments.
-            </p>
+            <h4 class="competency__heading">Architecture</h4>
+            <p class="competency__desc">Microservices, distributed systems, domain-driven design, legacy modernisation</p>
           </div>
 
           <div class="competency">
-            <h4 class="competency__heading">Security & Performance</h4>
-            <p class="competency__desc">
-              Strong background in web security (XSS, CSRF, SQL Injection, DoS),
-              vulnerability assessment, and performance tuning using SonarQube,
-              Dynatrace, and BlackDuck.
-            </p>
+            <h4 class="competency__heading">Security and performance</h4>
+            <p class="competency__desc">Web security, vulnerability assessment, SonarQube, Black Duck, Dynatrace</p>
           </div>
 
           <div class="competency">
-            <h4 class="competency__heading">Testing & Automation</h4>
-            <p class="competency__desc">
-              Proficient in unit and integration testing frameworks:
-              <strong>JUnit, Mockito</strong>, and automation tools such as
-              Karma, Jasmine, Puppeteer, and Newman.
-            </p>
+            <h4 class="competency__heading">Development</h4>
+            <p class="competency__desc">Java, Spring Boot, Hibernate, JavaScript, Angular, Vue, Node.js, Python</p>
           </div>
 
           <div class="competency">
-            <h4 class="competency__heading">Database & Data Management</h4>
-            <p class="competency__desc">
-              Experience designing schemas and optimizing queries for
-              <strong>Oracle, MySQL</strong>
-              and NoSQL (MongoDB, Cassandra) for high-throughput systems.
-            </p>
+            <h4 class="competency__heading">Data and testing</h4>
+            <p class="competency__desc">Oracle, MySQL, MongoDB, Cassandra, JUnit, Mockito, Puppeteer, PyTest</p>
           </div>
         </div>
       </section>
@@ -409,7 +400,7 @@
         <h3>Education</h3>
         <ul>
           <li>
-            <strong>B.Tech in Information Technology</strong> – West Bengal
+            <strong>BTech in Information Technology</strong>, West Bengal
             University of Technology, Kolkata (2006)
           </li>
         </ul>
